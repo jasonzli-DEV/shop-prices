@@ -3,97 +3,97 @@ pages:
     items:
       '1':
         material: AMETHYST_BLOCK
-        buy: 5.52
-        sell: 1.38
+        buy: 15
+        sell: 1.2
       '2':
         material: AMETHYST_SHARD
-        buy: 1.32
-        sell: 0.33
+        buy: 4
+        sell: 0.32
       '3':
         material: ANCIENT_DEBRIS
-        buy: 529
-        sell: 132.25
+        buy: 800
+        sell: 64
       '4':
         material: COAL
-        buy: 5.25
-        sell: 1.32
+        buy: 8
+        sell: 0.64
       '5':
         material: COAL_BLOCK
-        buy: 49.62
-        sell: 12.41
+        buy: 70
+        sell: 5.6
       '6':
         material: COPPER_BLOCK
-        buy: 3.86
-        sell: 0.97
+        buy: 12
+        sell: 0.96
       '7':
         material: COPPER_INGOT
-        buy: 0.92
-        sell: 0.23
+        buy: 2
+        sell: 0.16
       '8':
         material: COPPER_ORE
-        buy: 15
+        buy: 25
         sell: -1
       '9':
         material: DIAMOND
-        buy: 52.5
-        sell: 13.13
+        buy: 80
+        sell: 6.4
       '10':
         material: DIAMOND_BLOCK
-        buy: 496.13
-        sell: 124.04
+        buy: 700
+        sell: 56
       '11':
         material: EMERALD
-        buy: 39.38
-        sell: 9.85
+        buy: 60
+        sell: 4.8
       '12':
         material: EMERALD_BLOCK
-        buy: 372.1
-        sell: 93.03
+        buy: 520
+        sell: 41.6
       '13':
         material: GOLD_BLOCK
-        buy: 78.14
-        sell: 19.54
+        buy: 110
+        sell: 8.8
       '14':
         material: GOLD_INGOT
-        buy: 8.27
-        sell: 2.07
+        buy: 14
+        sell: 1.12
       '15':
         material: IRON_BLOCK
-        buy: 52.1
-        sell: 13.03
+        buy: 75
+        sell: 6
       '16':
         material: IRON_INGOT
-        buy: 5.52
-        sell: 1.38
+        buy: 10
+        sell: 0.8
       '17':
         material: LAPIS_BLOCK
-        buy: 68.22
-        sell: 17.06
+        buy: 90
+        sell: 7.2
       '18':
         material: LAPIS_LAZULI
-        buy: 7.22
-        sell: 1.81
+        buy: 12
+        sell: 0.96
       '19':
         material: NETHERITE_BLOCK
-        buy: 22374
-        sell: 5593.5
+        buy: 30000
+        sell: 2400
       '20':
         material: NETHERITE_INGOT
-        buy: 2367.62
-        sell: 591.91
+        buy: 3500
+        sell: 280
       '21':
         material: QUARTZ
-        buy: 8.27
-        sell: 2.07
+        buy: 12
+        sell: 0.96
       '22':
         material: QUARTZ_BLOCK
-        buy: 34.73
-        sell: 8.69
+        buy: 45
+        sell: 3.6
       '23':
         material: REDSTONE
-        buy: 3.5
-        sell: 0.88
+        buy: 6
+        sell: 0.48
       '24':
         material: REDSTONE_BLOCK
-        buy: 33.08
-        sell: 8.27
+        buy: 50
+        sell: 4

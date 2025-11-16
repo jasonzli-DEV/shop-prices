@@ -3,117 +3,117 @@ pages:
     items:
       '1':
         material: MUSIC_DISC_11
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '2':
         material: MUSIC_DISC_13
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '3':
         material: MUSIC_DISC_5
-        buy: 945
-        sell: 236.25
+        buy: 1500
+        sell: 120
       '4':
         material: MUSIC_DISC_BLOCKS
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '5':
         material: MUSIC_DISC_CAT
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '6':
         material: MUSIC_DISC_CHIRP
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '7':
         material: MUSIC_DISC_CREATOR
-        buy: 100
-        sell: 25
+        buy: 200
+        sell: 16
       '8':
         material: MUSIC_DISC_CREATOR_MUSIC_BOX
-        buy: 100
-        sell: 25
+        buy: 200
+        sell: 16
       '9':
         material: MUSIC_DISC_FAR
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '10':
         material: MUSIC_DISC_MALL
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '11':
         material: MUSIC_DISC_MELLOHI
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '12':
         material: MUSIC_DISC_OTHERSIDE
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '13':
         material: MUSIC_DISC_PIGSTEP
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '14':
         material: MUSIC_DISC_PRECIPICE
-        buy: 100
-        sell: 25
+        buy: 200
+        sell: 16
       '15':
         material: MUSIC_DISC_RELIC
-        buy: 100
-        sell: 25
+        buy: 200
+        sell: 16
       '16':
         material: MUSIC_DISC_STAL
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '17':
         material: MUSIC_DISC_STRAD
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '18':
         material: MUSIC_DISC_WAIT
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '19':
         material: MUSIC_DISC_WARD
-        buy: 75
-        sell: 18.75
+        buy: 150
+        sell: 12
       '20':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: ponder
       '21':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: admire
       '22':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: call
       '23':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: dream
       '24':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: feel
       '25':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: seek
       '26':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: sing
       '27':
         material: GOAT_HORN
-        buy: 100
-        sell: 25
+        buy: 180
+        sell: 14.4
         instrument: yearn

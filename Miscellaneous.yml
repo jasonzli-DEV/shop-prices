@@ -3,52 +3,52 @@ pages:
     items:
       '1':
         material: ANVIL
-        buy: 187.25
-        sell: 46.82
+        buy: 250
+        sell: 20
       '2':
         material: AXOLOTL_BUCKET
-        buy: 19.47
-        sell: 4.87
+        buy: 50
+        sell: 4
       '3':
         material: BELL
-        buy: 1000
-        sell: 250
+        buy: 1500
+        sell: 120
       '4':
         material: BRUSH
-        buy: 7.88
-        sell: 1.97
+        buy: 15
+        sell: 1.2
       '5':
         material: CARROT_ON_A_STICK
-        buy: 7.08
-        sell: 1.77
+        buy: 18
+        sell: 1.44
       '6':
         material: COBWEB
-        buy: 40
-        sell: 10
+        buy: 80
+        sell: 6.4
       '7':
         material: COD_BUCKET
-        buy: 25.77
-        sell: 6.45
+        buy: 30
+        sell: 2.4
       '8':
         material: ELYTRA
-        buy: 2415.2
+        buy: 5000
         sell: -1
       '9':
         material: ENDER_CHEST
-        buy: 273.12
-        sell: 68.28
+        buy: 400
+        sell: 32
       '10':
         material: ENDER_EYE
-        buy: 10.11
-        sell: 2.53
+        buy: 25
+        sell: 2
       '11':
         material: EXPERIENCE_BOTTLE
-        buy: 107.94
+        buy: 150
         sell: -1
       '999':
         material: FIREWORK
-        buy: 303
-        sell: 75
+        buy: 350
+        sell: 28
         duration: 2
         colors:
         - cyan
@@ -61,224 +61,224 @@ pages:
         shape: BURST
       '12':
         material: GLOW_INK_SAC
-        buy: 5.5
-        sell: 1.38
+        buy: 10
+        sell: 0.8
       '13':
         material: GLOWSTONE_DUST
-        buy: 7
-        sell: 1.75
+        buy: 15
+        sell: 1.2
       '14':
         material: HONEYCOMB
-        buy: 3.15
-        sell: 0.79
+        buy: 8
+        sell: 0.64
       '15':
         material: LAVA_BUCKET
-        buy: 18.4
-        sell: 4.6
+        buy: 30
+        sell: 2.4
       '16':
         material: LEAD
-        buy: 17.33
-        sell: 4.34
+        buy: 35
+        sell: 2.8
       '17':
         material: LILY_PAD
-        buy: 28
-        sell: 7
+        buy: 8
+        sell: 0.64
       '18':
         material: LODESTONE
-        buy: 650
+        buy: 1000
         sell: -1
       '19':
         material: MAP
-        buy: 29.06
-        sell: 7.27
+        buy: 50
+        sell: 4
       '20':
         material: MOSS_BLOCK
-        buy: 1
-        sell: 0.25
+        buy: 2
+        sell: 0.16
       '21':
         material: NAME_TAG
-        buy: 100
-        sell: 25
+        buy: 200
+        sell: 16
       '22':
         material: NETHER_STAR
-        buy: 1400
-        sell: 350
+        buy: 3000
+        sell: 240
       '23':
         material: POWDER_SNOW_BUCKET
-        buy: 33.99
-        sell: 8.5
+        buy: 35
+        sell: 2.8
       '24':
         material: PUFFERFISH_BUCKET
-        buy: 25.77
-        sell: 6.45
+        buy: 30
+        sell: 2.4
       '25':
         material: RED_BED
-        buy: 96.09
-        sell: 24.03
+        buy: 120
+        sell: 9.6
       '26':
         material: SADDLE
-        buy: 60
-        sell: 15
+        buy: 150
+        sell: 12
       '27':
         material: SALMON_BUCKET
-        buy: 25.77
-        sell: 6.45
+        buy: 30
+        sell: 2.4
       '28':
         material: SCAFFOLDING
-        buy: 1.33
-        sell: 0.34
+        buy: 3
+        sell: 0.24
       '29':
         material: SHULKER_SHELL
-        buy: 7
-        sell: 1.75
+        buy: 80
+        sell: 6.4
       '30':
         material: SNIFFER_EGG
-        buy: 23
-        sell: 5.75
+        buy: 200
+        sell: 16
       '31':
         material: SNOW
-        buy: 6.62
-        sell: 1.66
+        buy: 5
+        sell: 0.4
       '32':
         material: SNOWBALL
-        buy: 3
-        sell: 0.75
+        buy: 2
+        sell: 0.16
       '33':
         material: SPONGE
-        buy: 525
-        sell: 131.25
+        buy: 800
+        sell: 64
       '34':
         material: SPYGLASS
-        buy: 3.31
-        sell: 0.83
+        buy: 20
+        sell: 1.6
       '35':
         material: TADPOLE_BUCKET
-        buy: 19.47
-        sell: 4.87
+        buy: 50
+        sell: 4
       '36':
         material: TOTEM_OF_UNDYING
-        buy: 100
-        sell: 25
+        buy: 500
+        sell: 40
       '37':
         material: TRIDENT
-        buy: 180
-        sell: 45
+        buy: 400
+        sell: 32
       '38':
         material: TROPICAL_FISH_BUCKET
-        buy: 25.77
-        sell: 6.45
+        buy: 30
+        sell: 2.4
       '39':
         material: TURTLE_EGG
-        buy: 15
-        sell: 3.75
+        buy: 50
+        sell: 4
       '40':
         material: WARPED_FUNGUS_ON_A_STICK
-        buy: 23.65
-        sell: 5.92
+        buy: 35
+        sell: 2.8
       '41':
         material: WATER_BUCKET
-        buy: 18.34
-        sell: 4.59
+        buy: 25
+        sell: 2
       '42':
         material: WIND_CHARGE
-        buy: 5.25
-        sell: 1.32
+        buy: 12
+        sell: 0.96
       '43':
         material: WRITABLE_BOOK
-        buy: 48.95
-        sell: 12.24
+        buy: 80
+        sell: 6.4
       '44':
         material: CREEPER_BANNER_PATTERN
-        buy: 630.12
-        sell: 157.53
+        buy: 800
+        sell: 64
   page2:
     items:
       '45':
         material: FLOW_BANNER_PATTERN
-        buy: 1200
-        sell: 300
+        buy: 2000
+        sell: 160
       '46':
         material: FLOWER_BANNER_PATTERN
-        buy: 1.17
-        sell: 0.3
+        buy: 10
+        sell: 0.8
       '47':
         material: GLOBE_BANNER_PATTERN
-        buy: 330.75
-        sell: 82.69
+        buy: 500
+        sell: 40
       '48':
         material: GUSTER_BANNER_PATTERN
-        buy: 800
-        sell: 200
+        buy: 1500
+        sell: 120
       '49':
         material: MOJANG_BANNER_PATTERN
-        buy: 10500.12
-        sell: 2625.03
+        buy: 15000
+        sell: 1200
       '50':
         material: PIGLIN_BANNER_PATTERN
-        buy: 10000
-        sell: 2500
+        buy: 12000
+        sell: 960
       '51':
         material: SKULL_BANNER_PATTERN
-        buy: 1050.12
-        sell: 262.53
+        buy: 1500
+        sell: 120
       '52':
         material: CLOCK
-        buy: 38.41
-        sell: 9.61
+        buy: 60
+        sell: 4.8
       '53':
         material: COMPASS
-        buy: 26.83
-        sell: 6.71
+        buy: 50
+        sell: 4
       '54':
         material: RECOVERY_COMPASS
-        buy: 868.17
-        sell: 217.05
+        buy: 1200
+        sell: 96
       '55':
         material: BIG_DRIPLEAF
-        buy: 10
-        sell: 2.5
+        buy: 15
+        sell: 1.2
       '56':
         material: SMALL_DRIPLEAF
-        buy: 10
-        sell: 2.5
+        buy: 15
+        sell: 1.2
       '57':
         material: BEACON
-        buy: 1601.52
-        sell: 400.38
+        buy: 2500
+        sell: 200
       '58':
         material: END_ROD
-        buy: 2.14
-        sell: 0.54
+        buy: 8
+        sell: 0.64
       '59':
         material: LANTERN
-        buy: 6.5
-        sell: 1.63
+        buy: 20
+        sell: 1.6
       '60':
         material: SOUL_LANTERN
-        buy: 9.26
-        sell: 2.32
+        buy: 25
+        sell: 2
       '61':
         material: CAMPFIRE
-        buy: 16.79
-        sell: 4.2
+        buy: 30
+        sell: 2.4
       '62':
         material: SOUL_CAMPFIRE
-        buy: 21.78
-        sell: 5.45
+        buy: 35
+        sell: 2.8
       '63':
         material: SCULK
-        buy: 12
-        sell: 3
+        buy: 25
+        sell: 2
       '64':
         material: SCULK_CATALYST
-        buy: 5000
-        sell: 1250
+        buy: 8000
+        sell: 640
       '65':
         material: SCULK_SHRIEKER
-        buy: 20000
-        sell: 5000
+        buy: 25000
+        sell: 2000
       '66':
         material: OMINOUS_BOTTLE
-        buy: 17500
-        sell: 3875
+        buy: 20000
+        sell: 1600
         ominous-strength: 5
