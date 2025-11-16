@@ -1,0 +1,1005 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: CALCITE
+        buy: 3
+        sell: 0.24
+      '2':
+        material: DRIPSTONE_BLOCK
+        buy: 2
+        sell: 0.16
+      '3':
+        material: HAY_BLOCK
+        buy: 25
+        sell: 2
+      '4':
+        material: HONEY_BLOCK
+        buy: 80
+        sell: 6.4
+      '5':
+        material: MAGMA_BLOCK
+        buy: 15
+        sell: 1.2
+      '6':
+        material: PACKED_ICE
+        buy: 30
+        sell: 2.4
+      '7':
+        material: ROOTED_DIRT
+        buy: 2
+        sell: 0.16
+      '8':
+        material: SLIME_BLOCK
+        buy: 120
+        sell: 9.6
+      '9':
+        material: SNOW_BLOCK
+        buy: 8
+        sell: 0.64
+      '10':
+        material: SOUL_SAND
+        buy: 12
+        sell: 0.96
+      '11':
+        material: TNT
+        buy: 400
+        sell: 32
+      '12':
+        material: ANDESITE
+        buy: 2
+        sell: 0.16
+      '13':
+        material: ANDESITE_SLAB
+        buy: 1
+        sell: 0.08
+      '14':
+        material: ANDESITE_STAIRS
+        buy: 2
+        sell: 0.16
+      '15':
+        material: POLISHED_ANDESITE
+        buy: 3
+        sell: 0.24
+      '16':
+        material: POLISHED_ANDESITE_SLAB
+        buy: 1.5
+        sell: 0.12
+      '17':
+        material: POLISHED_ANDESITE_STAIRS
+        buy: 3
+        sell: 0.24
+      '18':
+        material: BAMBOO_BLOCK
+        buy: 8
+        sell: 0.64
+      '19':
+        material: BAMBOO_MOSAIC
+        buy: 6
+        sell: 0.48
+      '20':
+        material: BAMBOO_MOSAIC_SLAB
+        buy: 3
+        sell: 0.24
+      '21':
+        material: BAMBOO_MOSAIC_STAIRS
+        buy: 6
+        sell: 0.48
+      '22':
+        material: BAMBOO_PLANKS
+        buy: 5
+        sell: 0.4
+      '23':
+        material: BAMBOO_SLAB
+        buy: 2.5
+        sell: 0.2
+      '24':
+        material: BAMBOO_STAIRS
+        buy: 5
+        sell: 0.4
+      '26':
+        material: BLACKSTONE
+        buy: 8
+        sell: 0.64
+      '27':
+        material: BLACKSTONE_SLAB
+        buy: 4
+        sell: 0.32
+      '28':
+        material: BLACKSTONE_STAIRS
+        buy: 8
+        sell: 0.64
+      '29':
+        material: POLISHED_BLACKSTONE
+        buy: 10
+        sell: 0.8
+      '30':
+        material: POLISHED_BLACKSTONE_BRICK_SLAB
+        buy: 5
+        sell: 0.4
+      '31':
+        material: POLISHED_BLACKSTONE_BRICK_STAIRS
+        buy: 10
+        sell: 0.8
+      '32':
+        material: POLISHED_BLACKSTONE_BRICKS
+        buy: 10
+        sell: 0.8
+      '33':
+        material: POLISHED_BLACKSTONE_SLAB
+        buy: 5
+        sell: 0.4
+      '34':
+        material: POLISHED_BLACKSTONE_STAIRS
+        buy: 10
+        sell: 0.8
+      '35':
+        material: BOOKSHELF
+        buy: 150
+        sell: 12
+      '36':
+        material: CHISELED_BOOKSHELF
+        buy: 140
+        sell: 11.2
+      '37':
+        material: BRICK_SLAB
+        buy: 35
+        sell: 2.8
+      '38':
+        material: BRICK_STAIRS
+        buy: 70
+        sell: 5.6
+      '39':
+        material: BRICKS
+        buy: 65
+        sell: 5.2
+      '50':
+        material: BASALT
+        buy: 10
+        sell: 0.8
+      '51':
+        material: COBBLESTONE
+        buy: 1
+        sell: 0.08
+      '52':
+        material: COBBLESTONE_SLAB
+        buy: 0.5
+        sell: 0.04
+      '53':
+        material: COBBLESTONE_STAIRS
+        buy: 1
+        sell: 0.08
+      '54':
+        material: MOSSY_COBBLESTONE
+        buy: 15
+        sell: 1.2
+      '55':
+        material: MOSSY_COBBLESTONE_SLAB
+        buy: 7.5
+        sell: 0.6
+      '56':
+        material: MOSSY_COBBLESTONE_STAIRS
+        buy: 15
+        sell: 1.2
+  page2:
+    items:
+      '57':
+        material: BLACK_CONCRETE
+        buy: 50
+        sell: 4
+      '58':
+        material: BLUE_CONCRETE
+        buy: 50
+        sell: 4
+      '59':
+        material: BROWN_CONCRETE
+        buy: 50
+        sell: 4
+      '60':
+        material: CYAN_CONCRETE
+        buy: 50
+        sell: 4
+      '61':
+        material: GRAY_CONCRETE
+        buy: 50
+        sell: 4
+      '62':
+        material: GREEN_CONCRETE
+        buy: 50
+        sell: 4
+      '63':
+        material: LIGHT_BLUE_CONCRETE
+        buy: 50
+        sell: 4
+      '64':
+        material: LIGHT_GRAY_CONCRETE
+        buy: 50
+        sell: 4
+      '65':
+        material: LIME_CONCRETE
+        buy: 50
+        sell: 4
+      '66':
+        material: MAGENTA_CONCRETE
+        buy: 50
+        sell: 4
+      '67':
+        material: ORANGE_CONCRETE
+        buy: 50
+        sell: 4
+      '68':
+        material: PINK_CONCRETE
+        buy: 50
+        sell: 4
+      '69':
+        material: PURPLE_CONCRETE
+        buy: 50
+        sell: 4
+      '70':
+        material: RED_CONCRETE
+        buy: 50
+        sell: 4
+      '71':
+        material: WHITE_CONCRETE
+        buy: 50
+        sell: 4
+      '72':
+        material: YELLOW_CONCRETE
+        buy: 50
+        sell: 4
+      '73':
+        material: CHISELED_COPPER
+        buy: 45
+        sell: 3.6
+      '74':
+        material: EXPOSED_CHISELED_COPPER
+        buy: 45
+        sell: 3.6
+      '75':
+        material: OXIDIZED_CHISELED_COPPER
+        buy: 45
+        sell: 3.6
+      '76':
+        material: OXIDIZED_COPPER
+        buy: 50
+        sell: 4
+      '77':
+        material: WAXED_COPPER_BLOCK
+        buy: 55
+        sell: 4.4
+      '78':
+        material: WAXED_CUT_COPPER
+        buy: 50
+        sell: 4
+      '79':
+        material: WAXED_CUT_COPPER_SLAB
+        buy: 25
+        sell: 2
+      '80':
+        material: WAXED_CUT_COPPER_STAIRS
+        buy: 50
+        sell: 4
+      '81':
+        material: WAXED_EXPOSED_COPPER
+        buy: 55
+        sell: 4.4
+      '82':
+        material: WAXED_EXPOSED_CUT_COPPER
+        buy: 50
+        sell: 4
+      '83':
+        material: WAXED_EXPOSED_CUT_COPPER_SLAB
+        buy: 25
+        sell: 2
+      '84':
+        material: WAXED_EXPOSED_CUT_COPPER_STAIRS
+        buy: 50
+        sell: 4
+      '85':
+        material: WAXED_OXIDIZED_COPPER
+        buy: 55
+        sell: 4.4
+      '86':
+        material: WAXED_OXIDIZED_CUT_COPPER
+        buy: 50
+        sell: 4
+      '87':
+        material: WAXED_OXIDIZED_CUT_COPPER_SLAB
+        buy: 25
+        sell: 2
+      '88':
+        material: WAXED_OXIDIZED_CUT_COPPER_STAIRS
+        buy: 50
+        sell: 4
+      '89':
+        material: WAXED_WEATHERED_COPPER
+        buy: 55
+        sell: 4.4
+      '90':
+        material: WAXED_WEATHERED_CUT_COPPER
+        buy: 50
+        sell: 4
+      '91':
+        material: WAXED_WEATHERED_CUT_COPPER_SLAB
+        buy: 25
+        sell: 2
+      '92':
+        material: WAXED_WEATHERED_CUT_COPPER_STAIRS
+        buy: 50
+        sell: 4
+      '93':
+        material: WEATHERED_CHISELED_COPPER
+        buy: 45
+        sell: 3.6
+      '94':
+        material: COBBLED_DEEPSLATE
+        buy: 2
+        sell: 0.16
+      '95':
+        material: COBBLED_DEEPSLATE_SLAB
+        buy: 1
+        sell: 0.08
+      '96':
+        material: COBBLED_DEEPSLATE_STAIRS
+        buy: 2
+        sell: 0.16
+      '97':
+        material: DEEPSLATE
+        buy: 3
+        sell: 0.24
+      '98':
+        material: DEEPSLATE_TILE_SLAB
+        buy: 2
+        sell: 0.16
+      '99':
+        material: DEEPSLATE_TILE_STAIRS
+        buy: 4
+        sell: 0.32
+      '100':
+        material: DEEPSLATE_TILES
+        buy: 4
+        sell: 0.32
+      '101':
+        material: DIORITE
+        buy: 2
+        sell: 0.16
+  page3:
+    items:
+      '102':
+        material: DIORITE_SLAB
+        buy: 1
+        sell: 0.08
+      '103':
+        material: DIORITE_STAIRS
+        buy: 2
+        sell: 0.16
+      '104':
+        material: POLISHED_DIORITE
+        buy: 3
+        sell: 0.24
+      '105':
+        material: POLISHED_DIORITE_SLAB
+        buy: 1.5
+        sell: 0.12
+      '106':
+        material: POLISHED_DIORITE_STAIRS
+        buy: 3
+        sell: 0.24
+      '107':
+        material: CLAY
+        buy: 20
+        sell: 1.6
+      '108':
+        material: CRIMSON_NYLIUM
+        buy: 18
+        sell: 1.44
+      '109':
+        material: DIRT
+        buy: 1
+        sell: 0.08
+      '110':
+        material: GRASS_BLOCK
+        buy: 3
+        sell: 0.24
+      '111':
+        material: GRAVEL
+        buy: 5
+        sell: 0.4
+      '112':
+        material: MYCELIUM
+        buy: 15
+        sell: 1.2
+      '113':
+        material: PODZOL
+        buy: 12
+        sell: 0.96
+      '114':
+        material: WARPED_NYLIUM
+        buy: 18
+        sell: 1.44
+      '115':
+        material: END_STONE
+        buy: 100
+        sell: 8
+      '116':
+        material: END_STONE_BRICK_SLAB
+        buy: 55
+        sell: 4.4
+      '117':
+        material: END_STONE_BRICK_STAIRS
+        buy: 110
+        sell: 8.8
+      '118':
+        material: END_STONE_BRICKS
+        buy: 110
+        sell: 8.8
+      '119':
+        material: GLASS
+        buy: 15
+        sell: 1.2
+      '120':
+        material: GLASS_PANE
+        buy: 6
+        sell: 0.48
+      '121':
+        material: TINTED_GLASS
+        buy: 25
+        sell: 2
+      '122':
+        material: GRANITE
+        buy: 2
+        sell: 0.16
+      '123':
+        material: GRANITE_SLAB
+        buy: 1
+        sell: 0.08
+      '124':
+        material: GRANITE_STAIRS
+        buy: 2
+        sell: 0.16
+      '125':
+        material: POLISHED_GRANITE
+        buy: 3
+        sell: 0.24
+      '126':
+        material: POLISHED_GRANITE_SLAB
+        buy: 1.5
+        sell: 0.12
+      '127':
+        material: POLISHED_GRANITE_STAIRS
+        buy: 3
+        sell: 0.24
+      '128':
+        material: GLOWSTONE
+        buy: 80
+        sell: 6.4
+      '129':
+        material: MUD
+        buy: 8
+        sell: 0.64
+      '130':
+        material: MUD_BRICK_SLAB
+        buy: 15
+        sell: 1.2
+      '131':
+        material: MUD_BRICK_STAIRS
+        buy: 30
+        sell: 2.4
+      '132':
+        material: MUD_BRICK_WALL
+        buy: 30
+        sell: 2.4
+      '133':
+        material: MUD_BRICKS
+        buy: 28
+        sell: 2.24
+      '134':
+        material: PACKED_MUD
+        buy: 25
+        sell: 2
+      '135':
+        material: NETHERRACK
+        buy: 1
+        sell: 0.08
+      '136':
+        material: NETHER_BRICK_SLAB
+        buy: 4
+        sell: 0.32
+      '137':
+        material: NETHER_BRICK_STAIRS
+        buy: 8
+        sell: 0.64
+      '138':
+        material: NETHER_BRICKS
+        buy: 8
+        sell: 0.64
+      '139':
+        material: RED_NETHER_BRICK_SLAB
+        buy: 10
+        sell: 0.8
+      '140':
+        material: RED_NETHER_BRICK_STAIRS
+        buy: 20
+        sell: 1.6
+      '141':
+        material: RED_NETHER_BRICKS
+        buy: 18
+        sell: 1.44
+      '142':
+        material: CRYING_OBSIDIAN
+        buy: 200
+        sell: 16
+      '143':
+        material: OBSIDIAN
+        buy: 100
+        sell: 8
+      '144':
+        material: PRISMARINE
+        buy: 250
+        sell: 20
+      '145':
+        material: PRISMARINE_SLAB
+        buy: 125
+        sell: 10
+      '146':
+        material: PRISMARINE_STAIRS
+        buy: 250
+        sell: 20
+  page4:
+    items:
+      '147':
+        material: PRISMARINE_BRICK_SLAB
+        buy: 150
+        sell: 12
+      '148':
+        material: PRISMARINE_BRICK_STAIRS
+        buy: 300
+        sell: 24
+      '149':
+        material: PRISMARINE_BRICKS
+        buy: 280
+        sell: 22.4
+      '150':
+        material: DARK_PRISMARINE
+        buy: 300
+        sell: 24
+      '151':
+        material: DARK_PRISMARINE_SLAB
+        buy: 150
+        sell: 12
+      '152':
+        material: DARK_PRISMARINE_STAIRS
+        buy: 300
+        sell: 24
+      '153':
+        material: PURPUR_BLOCK
+        buy: 60
+        sell: 4.8
+      '154':
+        material: PURPUR_SLAB
+        buy: 30
+        sell: 2.4
+      '155':
+        material: PURPUR_STAIRS
+        buy: 60
+        sell: 4.8
+      '156':
+        material: QUARTZ_BRICKS
+        buy: 90
+        sell: 7.2
+      '157':
+        material: QUARTZ_SLAB
+        buy: 45
+        sell: 3.6
+      '158':
+        material: QUARTZ_STAIRS
+        buy: 90
+        sell: 7.2
+      '159':
+        material: RED_SAND
+        buy: 18
+        sell: 1.44
+      '160':
+        material: SAND
+        buy: 15
+        sell: 1.2
+      '161':
+        material: SANDSTONE
+        buy: 20
+        sell: 1.6
+      '162':
+        material: SANDSTONE_SLAB
+        buy: 10
+        sell: 0.8
+      '163':
+        material: SANDSTONE_STAIRS
+        buy: 20
+        sell: 1.6
+      '164':
+        material: SMOOTH_SANDSTONE
+        buy: 22
+        sell: 1.76
+      '165':
+        material: SMOOTH_SANDSTONE_SLAB
+        buy: 11
+        sell: 0.88
+      '166':
+        material: SMOOTH_SANDSTONE_STAIRS
+        buy: 22
+        sell: 1.76
+      '167':
+        material: RED_SANDSTONE
+        buy: 25
+        sell: 2
+      '168':
+        material: RED_SANDSTONE_SLAB
+        buy: 12.5
+        sell: 1
+      '169':
+        material: RED_SANDSTONE_STAIRS
+        buy: 25
+        sell: 2
+      '170':
+        material: SMOOTH_RED_SANDSTONE
+        buy: 28
+        sell: 2.24
+      '171':
+        material: SMOOTH_RED_SANDSTONE_SLAB
+        buy: 14
+        sell: 1.12
+      '172':
+        material: SMOOTH_RED_SANDSTONE_STAIRS
+        buy: 28
+        sell: 2.24
+      '173':
+        material: STONE
+        buy: 2
+        sell: 0.16
+      '174':
+        material: STONE_SLAB
+        buy: 1
+        sell: 0.08
+      '175':
+        material: STONE_STAIRS
+        buy: 2
+        sell: 0.16
+      '176':
+        material: STONE_BRICK_SLAB
+        buy: 2
+        sell: 0.16
+      '177':
+        material: STONE_BRICK_STAIRS
+        buy: 4
+        sell: 0.32
+      '178':
+        material: STONE_BRICKS
+        buy: 4
+        sell: 0.32
+      '179':
+        material: MOSSY_STONE_BRICK_SLAB
+        buy: 8
+        sell: 0.64
+      '180':
+        material: MOSSY_STONE_BRICK_STAIRS
+        buy: 16
+        sell: 1.28
+      '181':
+        material: MOSSY_STONE_BRICKS
+        buy: 15
+        sell: 1.2
+      '182':
+        material: TERRACOTTA
+        buy: 35
+        sell: 2.8
+      '183':
+        material: CHISELED_TUFF
+        buy: 12
+        sell: 0.96
+      '184':
+        material: CHISELED_TUFF_BRICKS
+        buy: 12
+        sell: 0.96
+      '185':
+        material: POLISHED_TUFF
+        buy: 10
+        sell: 0.8
+      '186':
+        material: POLISHED_TUFF_SLAB
+        buy: 5
+        sell: 0.4
+      '187':
+        material: POLISHED_TUFF_STAIRS
+        buy: 10
+        sell: 0.8
+      '188':
+        material: TUFF
+        buy: 8
+        sell: 0.64
+      '189':
+        material: TUFF_BRICK_SLAB
+        buy: 6
+        sell: 0.48
+      '190':
+        material: TUFF_BRICK_STAIRS
+        buy: 12
+        sell: 0.96
+      '191':
+        material: TUFF_BRICKS
+        buy: 12
+        sell: 0.96
+  page5:
+    items:
+      '192':
+        material: TUFF_SLAB
+        buy: 4
+        sell: 0.32
+      '193':
+        material: TUFF_STAIRS
+        buy: 8
+        sell: 0.64
+      '194':
+        material: ACACIA_LOG
+        buy: 12
+        sell: 0.96
+      '195':
+        material: ACACIA_PLANKS
+        buy: 8
+        sell: 0.64
+      '196':
+        material: ACACIA_SLAB
+        buy: 4
+        sell: 0.32
+      '197':
+        material: ACACIA_STAIRS
+        buy: 8
+        sell: 0.64
+      '198':
+        material: ACACIA_WOOD
+        buy: 16
+        sell: 1.28
+      '199':
+        material: BIRCH_LOG
+        buy: 12
+        sell: 0.96
+      '200':
+        material: BIRCH_PLANKS
+        buy: 8
+        sell: 0.64
+      '201':
+        material: BIRCH_SLAB
+        buy: 4
+        sell: 0.32
+      '202':
+        material: BIRCH_STAIRS
+        buy: 8
+        sell: 0.64
+      '203':
+        material: BIRCH_WOOD
+        buy: 16
+        sell: 1.28
+      '204':
+        material: CRIMSON_HYPHAE
+        buy: 16
+        sell: 1.28
+      '205':
+        material: CRIMSON_PLANKS
+        buy: 8
+        sell: 0.64
+      '206':
+        material: CRIMSON_SLAB
+        buy: 4
+        sell: 0.32
+      '207':
+        material: CRIMSON_STAIRS
+        buy: 8
+        sell: 0.64
+      '208':
+        material: CRIMSON_STEM
+        buy: 12
+        sell: 0.96
+      '209':
+        material: DARK_OAK_LOG
+        buy: 12
+        sell: 0.96
+      '210':
+        material: DARK_OAK_PLANKS
+        buy: 8
+        sell: 0.64
+      '211':
+        material: DARK_OAK_SLAB
+        buy: 4
+        sell: 0.32
+      '212':
+        material: DARK_OAK_STAIRS
+        buy: 8
+        sell: 0.64
+      '213':
+        material: DARK_OAK_WOOD
+        buy: 16
+        sell: 1.28
+      '214':
+        material: JUNGLE_LOG
+        buy: 12
+        sell: 0.96
+      '215':
+        material: JUNGLE_PLANKS
+        buy: 8
+        sell: 0.64
+      '216':
+        material: JUNGLE_SLAB
+        buy: 4
+        sell: 0.32
+      '217':
+        material: JUNGLE_STAIRS
+        buy: 8
+        sell: 0.64
+      '218':
+        material: JUNGLE_WOOD
+        buy: 16
+        sell: 1.28
+      '223':
+        material: MANGROVE_LOG
+        buy: 12
+        sell: 0.96
+      '224':
+        material: MANGROVE_PLANKS
+        buy: 8
+        sell: 0.64
+      '226':
+        material: MANGROVE_SLAB
+        buy: 4
+        sell: 0.32
+      '227':
+        material: MANGROVE_STAIRS
+        buy: 8
+        sell: 0.64
+      '229':
+        material: MANGROVE_WOOD
+        buy: 16
+        sell: 1.28
+      '230':
+        material: OAK_LOG
+        buy: 12
+        sell: 0.96
+      '231':
+        material: OAK_PLANKS
+        buy: 8
+        sell: 0.64
+      '232':
+        material: OAK_SLAB
+        buy: 4
+        sell: 0.32
+      '233':
+        material: OAK_STAIRS
+        buy: 8
+        sell: 0.64
+      '234':
+        material: OAK_WOOD
+        buy: 16
+        sell: 1.28
+      '235':
+        material: SPRUCE_LOG
+        buy: 12
+        sell: 0.96
+      '236':
+        material: SPRUCE_PLANKS
+        buy: 8
+        sell: 0.64
+      '237':
+        material: SPRUCE_SLAB
+        buy: 4
+        sell: 0.32
+      '238':
+        material: SPRUCE_STAIRS
+        buy: 8
+        sell: 0.64
+      '239':
+        material: SPRUCE_WOOD
+        buy: 16
+        sell: 1.28
+      '43':
+        material: CHERRY_LOG
+        buy: 12
+        sell: 0.96
+      '44':
+        material: CHERRY_PLANKS
+        buy: 8
+        sell: 0.64
+      '45':
+        material: CHERRY_SLAB
+        buy: 4
+        sell: 0.32
+  page6:
+    items:
+      '46':
+        material: CHERRY_STAIRS
+        buy: 8
+        sell: 0.64
+      '47':
+        material: CHERRY_WOOD
+        buy: 16
+        sell: 1.28
+      '242':
+        material: WARPED_HYPHAE
+        buy: 16
+        sell: 1.28
+      '243':
+        material: WARPED_PLANKS
+        buy: 8
+        sell: 0.64
+      '244':
+        material: WARPED_SLAB
+        buy: 4
+        sell: 0.32
+      '245':
+        material: WARPED_STAIRS
+        buy: 8
+        sell: 0.64
+      '246':
+        material: WARPED_STEM
+        buy: 12
+        sell: 0.96
+      '247':
+        material: BLACK_WOOL
+        buy: 60
+        sell: 4.8
+      '248':
+        material: BLUE_WOOL
+        buy: 60
+        sell: 4.8
+      '249':
+        material: BROWN_WOOL
+        buy: 60
+        sell: 4.8
+      '250':
+        material: CYAN_WOOL
+        buy: 60
+        sell: 4.8
+      '251':
+        material: GRAY_WOOL
+        buy: 60
+        sell: 4.8
+      '252':
+        material: GREEN_WOOL
+        buy: 60
+        sell: 4.8
+      '253':
+        material: LIGHT_BLUE_WOOL
+        buy: 60
+        sell: 4.8
+      '254':
+        material: LIGHT_GRAY_WOOL
+        buy: 60
+        sell: 4.8
+      '255':
+        material: LIME_WOOL
+        buy: 60
+        sell: 4.8
+      '256':
+        material: MAGENTA_WOOL
+        buy: 60
+        sell: 4.8
+      '257':
+        material: ORANGE_WOOL
+        buy: 60
+        sell: 4.8
+      '258':
+        material: PINK_WOOL
+        buy: 60
+        sell: 4.8
+      '259':
+        material: PURPLE_WOOL
+        buy: 60
+        sell: 4.8
+      '260':
+        material: RED_WOOL
+        buy: 60
+        sell: 4.8
+      '261':
+        material: WHITE_WOOL
+        buy: 60
+        sell: 4.8
+      '262':
+        material: YELLOW_WOOL
+        buy: 60
+        sell: 4.8
